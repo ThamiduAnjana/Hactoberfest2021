@@ -1,3 +1,4 @@
+import utils.session
 from morse import MorseCode
 
 # Creating a traslate object using MorseCode class
